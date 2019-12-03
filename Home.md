@@ -1,8 +1,10 @@
 Pupil Invisible Monitor app is a stand-alone desktop app used to view real-time scene video with gaze data visualization from all Pupil Invisible Companion Devices on the same Wifi network.
 
 ## Users
+Download the latest Pupil Invisible Monitor app!
+
 <a
-href="https://pupil-labs.com"
+href="https://github.com/pupil-labs/pupil-invisible-monitor/releases/latest"
 rel="noopener"
 target="_blank">
 	<p align="center">
