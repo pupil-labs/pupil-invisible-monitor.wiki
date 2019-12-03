@@ -8,7 +8,7 @@ target="_blank">
 	<p align="center">
 		<img 
 		src="https://raw.githubusercontent.com/wiki/pupil-labs/pupil-invisible-monitor/media/pupil_labs_pupil_invisible_app_banner.jpg" 
-		alt="Pupil Labs - Pupil Invisible Monitor: Realtime streaming ."/>
+		alt="Pupil Labs - Pupil Invisible Monitor: desktop app to monitor real-time scene video and gaze data."/>
 	</p>
 </a>
 
